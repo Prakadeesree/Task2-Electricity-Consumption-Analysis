@@ -31,3 +31,5 @@ coverage.xml
 # Dataset files
 data/household_power_consumption.txt
 individual+household+electric+power+consumption.zip
+data/*.pkl
+frontend/node_modules/
